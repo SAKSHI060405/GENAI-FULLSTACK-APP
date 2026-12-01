@@ -1,4 +1,4 @@
-# GenAI-Powered Full-Stack Web Application
+# GenAI-Powered Full-Stack Web App
 
 A full-stack web application combining modern web development with Generative AI to provide intelligent, interactive functionality.
 
